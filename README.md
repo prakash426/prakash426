@@ -8,16 +8,15 @@ I build Salesforce apps and automation, explore AI agents, and share what I lear
 
 ## Selected projects
 
-[![agentforce-foundry. Agentforce starters with Apex actions and a testing harness.](assets/agentforce-foundry.svg)](https://github.com/prakash426/agentforce-foundry)
-
-[![soql-companion. A browser extension for working with SOQL.](assets/soql-companion.svg)](https://github.com/prakash426/soql-companion)
-
-[![CancerInfo-API. A public API for cancer information with source attribution.](assets/CancerInfo-API.svg)](https://github.com/prakash426/CancerInfo-API)
-
-[![lwc-dojo. A practice project for Lightning Web Components.](assets/lwc-dojo.svg)](https://github.com/prakash426/lwc-dojo)
+<p>
+<a href="https://github.com/prakash426/agentforce-foundry"><img src="assets/agentforce-foundry.svg" width="49%" alt="Agentforce Foundry. Reusable Agentforce starters Apex actions and a test harness."/></a><a href="https://github.com/prakash426/soql-companion"><img src="assets/soql-companion.svg" width="49%" alt="SOQL Companion. A browser extension for working with SOQL."/></a><br/>
+<a href="https://github.com/prakash426/CancerInfo-API"><img src="assets/CancerInfo-API.svg" width="49%" alt="CancerInfo API. Public cancer information with source attribution."/></a><a href="https://github.com/prakash426/lwc-dojo"><img src="assets/lwc-dojo.svg" width="49%" alt="LWC Dojo. A practice space for Lightning Web Components."/></a>
+</p>
 
 ## GitHub activity
 
 ![Snapshot of my public contribution calendar from 2025-12-14 to 2026-12-17](assets/activity.svg)
 
-[The Trailhead Tribe](https://thetrailheadtribe.com/) · [Instagram](https://www.instagram.com/the_trailhead_tribe/)
+[![The Trailhead Tribe. Where I share what I learn about Salesforce.](assets/tribe.svg)](https://thetrailheadtribe.com/)
+
+[Read the blog](https://thetrailheadtribe.com/) · [Instagram](https://www.instagram.com/the_trailhead_tribe/)

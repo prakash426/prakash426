@@ -1,4 +1,4 @@
-![Pixel portrait of Jaya Prakash Merepala beside his name, Prakash. Salesforce Consultant in Dallas, Texas.](assets/prakash.svg)
+![Prakash, Salesforce Consultant. Pixel art of a code editor, torii gate, awareness ribbon, coffee, motorcycle, car, cloud and AI agent forms and moves around his name.](assets/prakash.svg)
 
 ## What I build
 

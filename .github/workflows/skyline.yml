@@ -1,0 +1,19 @@
+name: Refresh contribution skyline
+on:
+  schedule:
+    - cron: '37 8 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/skyline.py
+      - run: |
+          git add assets/activity.svg
+          if ! git diff --cached --quiet; then
+            git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Refresh six-month contribution skyline"
+            git push
+          fi

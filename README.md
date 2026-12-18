@@ -15,7 +15,7 @@ I build Salesforce apps and automation, explore AI agents, and share what I lear
 
 ## GitHub activity
 
-![Snapshot of my public contribution calendar from 2025-12-14 to 2026-12-17](assets/activity.svg)
+![Six-month skyline of public GitHub contributions. Each tower represents one day, with height proportional to activity on a compressed scale.](assets/activity.svg)
 
 [![The Trailhead Tribe. Where I share what I learn about Salesforce.](assets/tribe.svg)](https://thetrailheadtribe.com/)
 

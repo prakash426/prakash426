@@ -8,7 +8,7 @@
 
 ### Featured work
 
-[![OrgPulse. Trace field-level change impact through SFDX dependency graphs. Explore the repository.](assets/orgpulse.svg)](https://github.com/prakash426/orgpulse-rocm)
+[![OrgPulse. GPU scale architectural intelligence for Salesforce, that predicts blast radius and proves every quote. Explore the repository.](assets/orgpulse.svg)](https://github.com/prakash426/orgpulse-rocm)
 
 
 <p>
